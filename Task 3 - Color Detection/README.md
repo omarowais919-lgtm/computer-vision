@@ -1,0 +1,1 @@
+This task implements a real-time multi-point color detection system using Python and OpenCV. It captures video from a webcam, converts frames from BGR to HSV color space, and identifies colors at multiple points across the frame using predefined HSV ranges. The detected color names are displayed directly on the video feed.
