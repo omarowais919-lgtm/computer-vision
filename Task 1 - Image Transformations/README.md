@@ -1,0 +1,1 @@
+This task demonstrates basic image geometric transformations using Python and OpenCV, including image translation, rotation (45°), and horizontal flipping. The original image and transformed versions are displayed side by side using Matplotlib. The image is loaded directly from an online URL.
