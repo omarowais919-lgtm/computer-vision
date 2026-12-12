@@ -1,0 +1,1 @@
+Task 5: a real-time color detector built with OpenCV. Reads webcam frames, converts them to HSV, identifies the color of the center pixel from its hue value, and displays the color name on screen. Press ESC to quit.
