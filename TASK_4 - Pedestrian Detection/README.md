@@ -1,0 +1,1 @@
+Python-based pedestrian detection using OpenCV and HOG (Histogram of Oriented Gradients). The notebook downloads an image from the internet, displays the original image, detects pedestrians, draws bounding boxes around detected people, and displays the final result.
